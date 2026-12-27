@@ -1,0 +1,9 @@
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.
+# Digital License Management Platform
+flask>=2.3.0
+flask-login>=0.6.0
+flask-sqlalchemy>=3.1.0
+flask-wtf>=1.2.0
+werkzeug>=2.3.0
+sqlalchemy>=2.0.0
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.

@@ -1,0 +1,141 @@
+{
+  "remote": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT",
+  "files": [
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/CHANGELOG.md",
+      "listed_size": 302,
+      "written_size": 302
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/INSTALL.md",
+      "listed_size": 346,
+      "written_size": 346
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/LICENSE.md",
+      "listed_size": 303,
+      "written_size": 303
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/PRODUCT-ID",
+      "listed_size": 15,
+      "written_size": 15
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/QUICKSTART.md",
+      "listed_size": 240,
+      "written_size": 240
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/README.md",
+      "listed_size": 262,
+      "written_size": 262
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/SECURITY.md",
+      "listed_size": 294,
+      "written_size": 294
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/START-HERE.md",
+      "listed_size": 337,
+      "written_size": 337
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/SUPPORT.md",
+      "listed_size": 265,
+      "written_size": 265
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/VERSION",
+      "listed_size": 6,
+      "written_size": 6
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/install.sh",
+      "listed_size": 687,
+      "written_size": 687
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/migrations/001_initial.sql",
+      "listed_size": 1455,
+      "written_size": 1455
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/requirements.txt",
+      "listed_size": 232,
+      "written_size": 232
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/src/app.py",
+      "listed_size": 9249,
+      "written_size": 9249
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/src/templates/base.html",
+      "listed_size": 3689,
+      "written_size": 3689
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/src/templates/dashboard.html",
+      "listed_size": 1251,
+      "written_size": 1251
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/src/templates/licenses.html",
+      "listed_size": 1716,
+      "written_size": 1716
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/src/templates/login.html",
+      "listed_size": 630,
+      "written_size": 630
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/src/templates/renewals.html",
+      "listed_size": 1090,
+      "written_size": 1090
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/src/templates/setup.html",
+      "listed_size": 860,
+      "written_size": 860
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/src/templates/vendors.html",
+      "listed_size": 843,
+      "written_size": 843
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/start.sh",
+      "listed_size": 659,
+      "written_size": 659
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/status.sh",
+      "listed_size": 496,
+      "written_size": 496
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/stop.sh",
+      "listed_size": 476,
+      "written_size": 476
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/tests/conftest.py",
+      "listed_size": 589,
+      "written_size": 589
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/tests/test_ms10_app.py",
+      "listed_size": 4766,
+      "written_size": 4766
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS10-DIGITAL-LICENSE-MANAGEMENT/uninstall.sh",
+      "listed_size": 378,
+      "written_size": 378
+    }
+  ],
+  "skipped": []
+}

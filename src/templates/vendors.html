@@ -1,0 +1,16 @@
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% extends "base.html" %}
+{% block content %}
+<h1>Vendors</h1>
+<div class="card"><form method="POST" class="form-row">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <div class="field"><label>Name</label><input name="name" required></div>
+  <div class="field"><label>Website</label><input name="website"></div>
+  <div class="field"><label>Support Email</label><input name="support_email" type="email"></div>
+  <div class="field" style="align-self:flex-end"><button class="btn" type="submit">Add</button></div>
+</form></div>
+<div class="card"><table><tr><th>Name</th><th>Website</th><th>Support</th></tr>
+{% for v in vendors %}<tr><td>{{ v.name }}</td><td>{{ v.website or '—' }}</td><td>{{ v.support_email or '—' }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->

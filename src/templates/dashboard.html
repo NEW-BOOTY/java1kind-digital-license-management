@@ -1,0 +1,19 @@
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% extends "base.html" %}
+{% block content %}
+<h1>Dashboard</h1>
+<div class="stat-grid">
+  <div class="stat"><div class="num">{{ stats.total }}</div><div class="label">Licenses</div></div>
+  <div class="stat"><div class="num">{{ stats.active }}</div><div class="label">Active</div></div>
+  <div class="stat"><div class="num">{{ stats.total_seats }}</div><div class="label">Seats</div></div>
+  <div class="stat"><div class="num">{{ stats.assigned }}</div><div class="label">Assigned</div></div>
+  <div class="stat"><div class="num">{{ stats.vendors }}</div><div class="label">Vendors</div></div>
+  <div class="stat"><div class="num">{{ stats.upcoming }}</div><div class="label">Upcoming Renewals</div></div>
+  <div class="stat"><div class="num">${{ stats.total_cost }}</div><div class="label">Total Cost</div></div>
+</div>
+<div class="card"><h2 style="font-size:1rem;margin-bottom:.75rem;">Expiring Soon</h2>
+<table><tr><th>Name</th><th>Renewal Date</th><th>Cost</th></tr>
+{% for l in expiring %}<tr><td>{{ l.name }}</td><td>{{ l.renewal_date }}</td><td>${{ "%.2f"|format(l.cost) }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
